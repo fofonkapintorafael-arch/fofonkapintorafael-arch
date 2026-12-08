@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=4500&pause=1800&color=27EBF7&center=true&vCenter=true&width=800&lines=Tecnologia%2C+aprendizado+e+inova%C3%A7%C3%A3o" />
+</p>
+
 <div align="center">
 
 #    Rafael Fofonka Martins Pinto
