@@ -2,13 +2,15 @@
 
 # 👨‍💻 Rafael Fofonka Martins Pinto
 
-### Técnico em Desenvolvimento de Sistemas - Suporte Técnico  
- 
-Sou estudante de Tecnologia da Informação, com 1 ano de experiência profissional nas áreas de Suporte Técnico e Desenvolvimento de Software.
+### Estudante de Desenvolvimento de Sistemas | Suporte de Sistemas
 
-Tenho grande interesse em tecnologia e busco constantemente aprimorar meus conhecimentos, explorar novas ferramentas e desenvolver soluções que contribuam para a inovação e a eficiência dos processos.
+Atualmente atuo na área de Tecnologia da Informação, com foco em Suporte de Sistemas, enquanto desenvolvo meus conhecimentos em programação, banco de dados e desenvolvimento de software.
 
-Possuo interesse em desenvolvimento de software, suporte a sistemas, automação e resolução de problemas, sempre motivado pelo aprendizado contínuo e pelo desafio de transformar ideias em soluções tecnológicas.
+Sou formado em Técnico em Administração e atualmente curso Técnico em Desenvolvimento de Sistemas pelo Senac/Unisinos – São Leopoldo.
+
+Tenho interesse em tecnologia, resolução de problemas e desenvolvimento de soluções que contribuam para a melhoria de processos e experiências dos usuários.
+
+Acredito no aprendizado contínuo, na colaboração e na aplicação prática do conhecimento como caminhos para o crescimento profissional.
 
 <br>
 
@@ -18,13 +20,15 @@ Possuo interesse em desenvolvimento de software, suporte a sistemas, automação
 
 ## 👋 Sobre mim
 
-Sou profissional da área de Tecnologia da Informação, com experiência em suporte de sistemas e conhecimentos em desenvolvimento de software, banco de dados e tecnologia.
+Sou estudante de Tecnologia da Informação, formado em Técnico em Administração e atualmente cursando Técnico em Desenvolvimento de Sistemas (TDS) pelo Senac/Unisinos – São Leopoldo.
 
-Atualmente atuo na área de suporte de sistemas, auxiliando no atendimento a clientes, análise de demandas e resolução de problemas relacionados a sistemas. Também estou em formação técnica em Desenvolvimento de Sistemas, ampliando meus conhecimentos em programação, SQL, JavaScript, TypeScript, Java e modelagem de dados.
+Atualmente trabalho na área de Suporte de Sistemas, atuando no atendimento a clientes, análise de solicitações e identificação de problemas relacionados a sistemas. Durante essa experiência, venho ampliando meus conhecimentos em SQL, banco de dados e funcionamento de sistemas.
 
-Ao longo da minha trajetória acadêmica e profissional, desenvolvi habilidades de comunicação, organização, trabalho em equipe e aprendizado contínuo. Tenho interesse em desenvolvimento de software, automação de processos, análise de dados e soluções tecnológicas.
+Paralelamente, estudo desenvolvimento de software, com conhecimentos em Java, JavaScript, TypeScript, lógica de programação e modelagem de dados.
 
-Acredito que a tecnologia deve facilitar processos, solucionar problemas e gerar resultados reais. Por isso, busco unir conhecimento técnico, dedicação, capacidade de aprendizado e vontade de evoluir constantemente no setor de TI.
+Minha formação em Administração também contribui para minha visão sobre processos, organização e necessidades de negócio.
+
+Tenho como objetivo continuar evoluindo profissionalmente na área de tecnologia, ampliando minha experiência tanto em suporte quanto em desenvolvimento de sistemas.
 
 ## 🎓 Formação acadêmica
 
@@ -36,13 +40,16 @@ Acredito que a tecnologia deve facilitar processos, solucionar problemas e gerar
 
 ## 💼 Experiência profissional
 
-Atualmente trabalho na área de suporte técnico.
+### 🖥️ Suporte de Sistemas
 
-| Área                    | Experiência                                                      |
-| :---------------------- | :--------------------------------------------------------------- |
-| 💻 Desenvolvimento       | Desenvolvimento e manutenção de sistemas                         |
-| 🗄️ Banco de Dados        | Modelagem, consultas, integração e administração de dados        |
-| 🛠️ Suporte               | Suporte técnico, análise de problemas e atendimento              |
+Atuação na área de suporte, com foco no atendimento a clientes e auxílio na resolução de demandas relacionadas aos sistemas.
+
+- Atendimento e suporte aos clientes.
+- Identificação e análise de problemas em sistemas.
+- Investigação de ocorrências e solicitações técnicas.
+- Utilização de ferramentas de acesso remoto.
+- Desenvolvimento de conhecimentos em SQL e consultas a banco de dados.
+- Aprendizado sobre funcionalidades e funcionamento dos sistemas.
 
 ## 🚀 Principais áreas de interesse
 
