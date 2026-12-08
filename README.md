@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👨‍💻 Rafael Fofonka Martins Pinto
+#    Rafael Fofonka Martins Pinto
 
 ### Estudante de Desenvolvimento de Sistemas | Suporte de Sistemas
 
